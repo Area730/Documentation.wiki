@@ -80,7 +80,7 @@ AndroidNotifications.showToast("Download completed");
 
 Source code of the plugin is included in the package. You can easily modify it for your needs. Java library is created with **AndroidStudio**. (you should also mofidy few paths in **build.gradle** file in **deleteOldJar** and **exportJar** tasks. Check comments in those tasks)
 
-To export jar from AndroidStudio go to **Gradle Projects/Tasks/Other** and run **exportJar** task.
+To export jar from AndroidStudio go to _Gradle Projects/Tasks/Other_ and run **exportJar** task.
 
 To debug this plugin in AndroidStudio add **Area730Log** log tag to you logcat filter.
 
