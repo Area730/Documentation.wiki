@@ -78,5 +78,5 @@ AndroidNotifications.showToast("Download completed");
 
 
 ### Other
-All classes are located in **Area730.Notifications** namespace
+All classes are located in **Area730.Notifications** namespace   
 Example scene with sample code is included in the package (Assts/Area730/Notifications/Examples)
