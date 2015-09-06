@@ -15,7 +15,7 @@ NotificationBuilder builder = new NotificationBuilder(id, title, body);
 
 Then you can add extra options or edit the values of the existing using NotificationBuilder interface. All methods with description you can find in **NotificationBuilder.cs** file. 
 
-E.g.
+e.g.
 ```c#
 int id = 1;
 string title = "Notification titile";
@@ -37,4 +37,38 @@ After notification has been built, you have to schedule it
 
 ```c#
 AndroidNotifications.scheduleNotification(builder.build());
+```
+
+### Cancelling notifications (both repeating and one-time)
+To cancel the notification, simply call AndroidNotifications.cancelNotification(...).
+
+e.g.
+```c#
+//cancel notification with id 7
+AndroidNotifications.cancelNotification(7);
+```
+
+### Clearing shown notifications
+
+To clear certain notification use AndroidNotifications.clear(int id).
+
+```c#
+// clear shown notification with id 7
+AndroidNotifications.clear(7);
+```
+
+To clear all shown notifications use AndroidNotifications.clearAll().
+
+```c#
+// clear all shown notifications
+AndroidNotifications.clearAll();
+```
+
+### Showing native android toast
+
+To show a toast notification use AndroidNotifications.showToast(string text).
+
+e.g.
+```c#
+AndroidNotifications.showToast("Download completed");
 ```
