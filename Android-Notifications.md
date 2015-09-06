@@ -1,5 +1,5 @@
 
-
+### Creating notifications
 To use Android Local Notifications you have to import [plugin](https://github.com/) to your project.
 
 
@@ -64,7 +64,10 @@ To clear all shown notifications use AndroidNotifications.clearAll().
 AndroidNotifications.clearAll();
 ```
 
-### Showing native android toast
+### Updating notifications
+To update one-time or repeating notification, schedule a notification with updated data but with ID of the notification you want to update.
+
+### Showing android toast notfication
 
 To show a toast notification use AndroidNotifications.showToast(string text).
 
