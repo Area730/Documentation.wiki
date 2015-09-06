@@ -87,7 +87,7 @@ To debug this plugin in AndroidStudio add **Area730Log** log tag to you logcat f
 ### Other
 All classes are located in **Area730.Notifications** namespace    
     
-Example scene with sample code is included in the package (Assts/Area730/Notifications/Examples)     
+Example scene with sample code is included in the package (_Assets/Area730/Notifications/Examples_)     
 
 All classes' methods are well-commented    
 
