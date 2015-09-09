@@ -39,6 +39,8 @@ After notification has been built, you have to schedule it
 AndroidNotifications.scheduleNotification(builder.build());
 ```
 
+**NOTE:** If want to set custom notification icons - they must be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder (or one of those - for more info check out android developer guides on _drawable_ folders).
+
 ### Cancelling notifications (both repeating and one-time)
 To cancel the notification, simply call AndroidNotifications.cancelNotification(...).
 
