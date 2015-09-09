@@ -78,9 +78,10 @@ AndroidNotifications.showToast("Download completed");
 
 ### Modifying a plugin
 
-Source code of the plugin is included in the package. You can easily modify it for your needs. Java library is created with **AndroidStudio**. (you should also mofidy few paths in **build.gradle** file in **deleteOldJar** and **exportJar** tasks. Check comments in those tasks)
+Source code of the plugin is included in the package. You can easily extend it if you want. Java library is created with **AndroidStudio**. (you may also want to mofidy few paths in **build.gradle** file in **deleteOldJar** and **exportJar** tasks. Check comments in those tasks)
 
 To export jar from AndroidStudio go to _Gradle Projects/Tasks/Other_ and run **exportJar** task.
+![](https://leto38g.storage.yandex.net/rdisk/580b96448cdf24f9abeff58c7bf0e201c7e26e9a8f557454437c17e08cc2fc2a/inf/NrmVFPQmUZvTDCARrwOxLDpa_jcGAgeEchp_D31ZxZU10KgmjXkgBdT7nMbPEgrDhr4F1W1QPOY1v2JhNJEI8A==?uid=0&filename=2015-09-09%2017-07-33%20AndroidStudioProject%20-%20%5BD%20%20Projects%20Unity%205x%20Plugins%20Notifications%20AndroidStudioProject%5D%20-%20app%20-%20Androi.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=26f19a4f49b1c2f1effb1514ece443f7&force_default=no&ycrid=na-b6e2c047af9db67e61d5e9595be2bf21-downloader10g)
 
 To debug this plugin in AndroidStudio add **Area730Log** log tag to you logcat filter.
 
