@@ -24,13 +24,13 @@ string body = "Notification body";
 TimeSpan inteval = new TimeSpan(2, 0, 0); //2 hour interval
 
 NotificationBuilder builder = new NotificationBuilder(id, title, body);
-            builder.setTicker          ("New notification arrived!")
-                   .setDefaults        (NotificationBuilder.DEFAULT_ALL)
-                   .setAlertOnlyOnce   (true)
-                   .setDelay           (10000)     // show notification in 10 seconds
-                   .setRepeating       (true)
-                   .setAutoCancel      (true)
-                   .setInterval        (interval); // repeat notification every 2 hours
+        builder.setTicker          ("New notification arrived!")
+               .setDefaults        (NotificationBuilder.DEFAULT_ALL)
+               .setAlertOnlyOnce   (true)
+               .setDelay           (10000)     // show notification in 10 seconds
+               .setRepeating       (true)
+               .setAutoCancel      (true)
+               .setInterval        (interval); // repeat notification every 2 hours
 ```
 
 After notification has been built, you have to schedule it 
