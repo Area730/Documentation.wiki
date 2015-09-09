@@ -1,6 +1,6 @@
 
 ### Creating notifications
-To use Android Local Notifications you have to import [plugin](https://github.com/) to your project.
+To use Android Local Notifications you have to import [plugin](https://www.assetstore.unity3d.com/#!/content/45507) to your project.
 
 
 The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments (required notification fields) - id of the notification, title and notification text.
@@ -90,4 +90,3 @@ All classes are located in **Area730.Notifications** namespace
 Example scene with sample code is included in the package (_Assets/Area730/Notifications/Examples_)     
 
 All classes' methods are well-commented    
-
