@@ -70,6 +70,14 @@ AndroidNotifications.clearAll();
 ### Updating notifications
 To update one-time or repeating notification, schedule a notification with updated data but with ID of the notification you want to update.
 
+### Set notification icon background color
+You can set notification icon background color using builder.setColor(string color) function. The color you pass must be in one of these formats: #RRGGBB or #AARRGGBB
+
+```c#
+// set background color to blue
+builder.setColor("#00bfff");
+```
+
 ### Showing android toast notfication
 
 To show a toast notification use AndroidNotifications.showToast(string text).
