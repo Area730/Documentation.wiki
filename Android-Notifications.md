@@ -108,4 +108,4 @@ All classes' methods are well-commented
 
 ### Possible issues:
 If you are using Unity5 - add this manifest (https://yadi.sk/d/PIzCJa-jif8Zo) to _Assets/Plugins/Android_ folder.
-If it already contains a manifest - make sure it has UnityNativeActivity in it. 
+If it already contains a manifest - make sure it has **UnityNativeActivity** in it. 
