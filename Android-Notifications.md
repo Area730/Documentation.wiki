@@ -105,3 +105,7 @@ All classes are located in **Area730.Notifications** namespace
 Example scene with sample code is included in the package (_Assets/Area730/Notifications/Examples_)     
 
 All classes' methods are well-commented    
+
+### Possible issues:
+If you are using Unity5 - add this manifest (https://yadi.sk/d/PIzCJa-jif8Zo) to _Assets/Plugins/Android_ folder.
+If it already contains a manifest - make sure it has UnityNativeActivity in it. 
