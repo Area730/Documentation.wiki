@@ -106,6 +106,9 @@ Example scene with sample code is included in the package (_Assets/Area730/Notif
 
 All classes' methods are well-commented    
 
+### Notification editor
+If you link the small or large notification icon it will be automatically copied into Assets/Plugins/Android/res/drawable folder. You will probably also need to generate different icon sizes. Use these tools to do it: [tools](http://romannurik.github.io/AndroidAssetStudio/index.html). Use notification tool to generate small icons. To generate large icons use Launcher icon generator. The archive will contain mipmap folders. Copy files from them to drawable folders (Assets/Plugins/Android/res/drawable-) - hdpi to hdpi, mdpi to mdpi and so on.
+
 ### Possible issues:
 If you are using Unity5 - add this manifest (https://yadi.sk/d/PIzCJa-jif8Zo) to _Assets/Plugins/Android_ folder.
 If it already contains a manifest - make sure it has **UnityNativeActivity** in it. 
