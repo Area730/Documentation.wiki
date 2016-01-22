@@ -192,14 +192,21 @@ To show a toast notification use AndroidNotifications.showToast(string text).
 AndroidNotifications.showToast("Download completed");
 ```
 
+## Notification editor
+If you link the small or large notification icon it will be automatically copied into Assets/Plugins/Android/res/drawable folder. You will probably also need to generate different icon sizes. Use these tools to do it: [tools](http://romannurik.github.io/AndroidAssetStudio/index.html). Use notification tool to generate small icons. To generate large icons use Launcher icon generator. The archive will contain mipmap folders. Copy files from them to drawable folders (Assets/Plugins/Android/res/drawable-) - hdpi to hdpi, mdpi to mdpi and so on.
+
+
+
 ## Modifying a plugin
 
-Source code of the plugin is included in the package. You can easily extend it if you want. Java library is created with **AndroidStudio**. (you may also want to mofidy few paths in **build.gradle** file in **deleteOldJar** and **exportJar** tasks. Check comments in those tasks)
+Source code of the plugin is included in the package. You can easily extend it if you want. Java library is built with **AndroidStudio**. There are 2 tasks in _build.gradle_ file you should modify - **deleteOldJar** and **exportJar**.      
+![](https://s15h.storage.yandex.net/rdisk/cf19ad46ba288741f78d0c228dee44c6f918585f7d55bf00a87cbd1f2302f9fb/inf/fM5fuwoWqaVBdsEGmw0XOYxqK9JUuklfXp1lXAe3hqbZQv5Gm4aoZUGbasjkWr3aFxuKzzFoGg9YDndGVxStVw%3D%3D?uid=0&filename=gradleTasks.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-a1f4e5e8fecd64c98730405a11c6835e-downloader3d&ts=529ee9e3f4949&s=d85401ff137c883ce51545c78f99df4b8454c6126af6a95b01713c2be43cdf19&bp=/1/1/data-0.17:27141816163:27487)     
+
+In **deleteOldJar** task set path to the jar file you will export so every time you run a new build the old version will be deleted. In **exportJar** set the path where you want to export your jar.     
 
 To export jar from AndroidStudio go to _Gradle Projects/Tasks/Other_ and run **exportJar** task.
 
-
-In Unity plugin is under Plugins/Android/Notifications folder. It is stored as android library project so manifest, resources and libraries are merged with other during building.    
+In Unity plugin is in _Assets/Plugins/Android/Notifications_ folder. It is stored as android library project.
 
 To debug this plugin in AndroidStudio add **Area730Log** log tag to you logcat filter.
 
@@ -207,9 +214,3 @@ To debug this plugin in AndroidStudio add **Area730Log** log tag to you logcat f
 All classes are located in **Area730.Notifications** namespace    
     
 Example scene with sample code is included in the package (_Assets/Area730/Notifications/Examples_)     
-
-All classes' methods are well-commented    
-
-## Notification editor
-If you link the small or large notification icon it will be automatically copied into Assets/Plugins/Android/res/drawable folder. You will probably also need to generate different icon sizes. Use these tools to do it: [tools](http://romannurik.github.io/AndroidAssetStudio/index.html). Use notification tool to generate small icons. To generate large icons use Launcher icon generator. The archive will contain mipmap folders. Copy files from them to drawable folders (Assets/Plugins/Android/res/drawable-) - hdpi to hdpi, mdpi to mdpi and so on.
-
