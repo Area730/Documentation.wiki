@@ -65,7 +65,7 @@ int id          = 1;
 string title    = "New notification";
 string body     = "You have some unfinished business!";
 
-// Show notification in one hour
+// Show notification in 15 minutes
 TimeSpan delay  = new TimeSpan(0, 15, 0); 
 
 NotificationBuilder builder = new NotificationBuilder(id, title, body);
