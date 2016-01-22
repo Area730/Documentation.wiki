@@ -104,7 +104,7 @@ AndroidNotifications.scheduleNotification(builder.build());
 ```
 
 ## Settings custom icons
-You can set custom icons for your notification. There are 2 types of icon - small and large. Small icon should be mask. And large icon can be regular one. Both icons should be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder or one of the drawable folders (e.g. drawable-mdpi etc.). 
+You can set custom icons for your notification. There are 2 types of icon - small and large. Small icon is mask.  Both icons should be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder or one of the drawable folders (e.g. drawable-mdpi etc.). 
 
 I suggest you use these icon generators for icons:    
 
