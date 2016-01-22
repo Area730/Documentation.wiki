@@ -35,6 +35,21 @@ NotificationBuilder builder = new NotificationBuilder(id, title, body);
 AndroidNotifications.scheduleNotification(builder.build());
 ```
 
+This notification will be delivered immediately. If you want to set delay - call builder.setDelay(int miliseconds) or builder.setDelay(System.TimeSpan delayTime). The next example shows how to create a notification that will be shown in one hour:
+
+```c#
+int id          = 1;
+string title    = "Notification titile";
+string body     = "Notification body";
+
+// Show notification in one hour
+TimeSpan delay  = new TimeSpan(1, 0, 0); 
+
+NotificationBuilder builder = new NotificationBuilder(id, title, body);
+builder.setDelay(delay);
+
+AndroidNotifications.scheduleNotification(builder.build());
+```
 
 ### Creating notifications
 To use Android Local Notifications you have to import [plugin](https://www.assetstore.unity3d.com/#!/content/45507) to your project.
