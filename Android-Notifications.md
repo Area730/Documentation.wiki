@@ -9,7 +9,7 @@ If you have activity that extends **UnityPlayerNativeActivity **- set its full n
  
 ![](https://s80f.storage.yandex.net/rdisk/2c21d73789390e984906ea618594ac78f7edb74210a100ca0e7c845a314f281d/inf/fM5fuwoWqaVBdsEGmw0XObS8y9udWravgAB4lGU8gE9j9GZCTOMfNT9cJZeTzn8Ti7LwA0HbfTnt6WA208BhNw%3D%3D?uid=0&filename=unityClassField.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-117956214439f66fdd4c42a18d18f85c-downloader10h&ts=529e4b75a67a5&s=fce78d907395223a9ca7a8cad11467d21751df584119ceb6107bda0aab7a0467&bp=/47/2/data-0.6:13365200476:10265)
 
-If you don't have any - add this activity to your manifest (between <application> tags):
+If you don't have any - add this activity to your manifest:
 
 ```xml
 <activity android:name="com.unity3d.player.UnityPlayerNativeActivity" android:label="@string/app_name">
@@ -22,6 +22,19 @@ If you don't have any - add this activity to your manifest (between <application
     <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false" />
 </activity>
 ```
+### Schedule simple notification
+The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
+
+How to schedule the simple notification from code:
+```c#
+int id          = 1;
+string title    = "Notification titile";
+string body     = "Notification body";
+
+NotificationBuilder builder = new NotificationBuilder(id, title, body);
+AndroidNotifications.scheduleNotification(builder.build());
+```
+
 
 ### Creating notifications
 To use Android Local Notifications you have to import [plugin](https://www.assetstore.unity3d.com/#!/content/45507) to your project.
