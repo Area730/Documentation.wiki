@@ -22,7 +22,7 @@ If you don't have any - add this activity to your manifest:
     <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false" />
 </activity>
 ```
-### Schedule notifications
+## Schedule simple notifications
 The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
 
 The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments - id of the notification, title and notification text.
@@ -36,8 +36,7 @@ string body     = "Notification body";
 NotificationBuilder builder = new NotificationBuilder(id, title, body);
 AndroidNotifications.scheduleNotification(builder.build());
 ```
-
-
+## Schedule delayed notifications
 If you want to set delay - call builder.setDelay(int miliseconds) or builder.setDelay(System.TimeSpan delayTime). The next example shows how to create a notification that will be shown in one hour:
 
 ```c#
@@ -58,39 +57,59 @@ NotificationBuilder allows you to set different parameters of your notification 
 
 **All methods with description you can find in NotificationBuilder.cs file.**    
 
-Next example shows scheduling of the notification with 
-
-### Creating notifications
+Next example shows scheduling of the notification that will be shown in 15 minutes with ticker, default audio and vibration, with autocancel (if you click it - it will be removed from the list), and with red background color (background color is not supported on some Android versions, please refer to Android docs for more info)
 
 
-Then you can add extra options or edit the values of the existing using NotificationBuilder interface. 
-
-e.g.
 ```c#
-int id = 1;
-string title = "Notification titile";
-string body = "Notification body";
+int id          = 1;
+string title    = "New notification";
+string body     = "You have some unfinished business!";
 
-TimeSpan inteval = new TimeSpan(2, 0, 0); //2 hour interval
+// Show notification in one hour
+TimeSpan delay  = new TimeSpan(0, 15, 0); 
 
 NotificationBuilder builder = new NotificationBuilder(id, title, body);
-builder.setTicker          ("New notification arrived!")
-       .setDefaults        (NotificationBuilder.DEFAULT_ALL)
-       .setAlertOnlyOnce   (true)
-       .setDelay           (10000)     // show notification in 10 seconds
-       .setRepeating       (true)
-       .setAutoCancel      (true)
-       .setInterval        (interval); // repeat notification every 2 hours
+builder
+    .setTicker("New notification from your app!")
+    .setDefaults(NotificationBuilder.DEFAULT_ALL)
+    .setDelay(delay)
+    .setAutoCancel(true)
+    .setColor("#B30000");
+
+AndroidNotifications.scheduleNotification(builder.build()
 ```
 
-After notification has been built, you have to schedule it 
+## Repeating notifications
+To set repeating notification you should set notification as repeating **and set the time interval**.     
+Next example shows scheduling of the notification that will be shown in 5 minutes and then shown every 10 minutes:   
 
 ```c#
+int id              = 1;
+string title        = "New repeating notification";
+string body         = "You have some unfinished business!";
+
+ // Show notification in 5 minutes
+TimeSpan delay      = new TimeSpan(0, 5, 0);
+
+// Show notification with 10 minute interval
+TimeSpan interval   = new TimeSpan(0, 10, 0);
+
+NotificationBuilder builder = new NotificationBuilder(id, title, body);
+builder
+    .setDelay(delay)
+    .setRepeating(true)
+    .setInterval(interval);
+
 AndroidNotifications.scheduleNotification(builder.build());
 ```
 
-**NOTE:** If want to set custom notification icons - they must be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder (or one of those - for more info check out android developer guides on _drawable_ folders).      
-Custom sounds must be located in _Assets/Plugins/Android/Notfications/res/raw_ folder
+## Settings icons
+You can set custom icons for your notification. There are 2 types of icon - small and large. Small icon should be mask. And large icon can be regular one. Both icons should be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder or one of the drawable folders (e.g. drawable-mdpi etc.). 
+
+I suggest you use these icon generators for icons:
+1. [Small icon generator](http://romannurik.github.io/AndroidAssetStudio/icons-notification.html#source.space.trim=1&source.space.pad=0&name=ic_stat_example) - generate and download archive with your icons. Then just copy all drawable folders from the archive into _Assets/Plugins/Android/Notifications/res_ folder and set **the name of the icon without extension** as your small icon - **builder.setSmallIcon("myIcon")**  
+2. [Large icon generator](http://romannurik.github.io/AndroidAssetStudio/icons-launcher.html#foreground.space.trim=1&foreground.space.pad=0&foreColor=607d8b%2C0&crop=0&backgroundShape=square&backColor=ffffff%2C100&effects=none) - generate and download archive with your icons. The archive will contain mipmap folders (mipmap-mdpi, mipmap-hdpi etc.). Copy the icons into corresponding **drawable **folders in _Assets/Plugins/Android/Notifications/res_ folder (icon from mipmap-hdpi into drawable-hdpi, mipmap-mdpi into drawable-mdpi etc.). Next, set **the name of the icon without extension** as your large icon - **builder.setLargeIcon("myLargeIcon")**  
+
 
 ### Cancelling notifications (both repeating and one-time)
 To cancel the notification, simply call AndroidNotifications.cancelNotification(...).
