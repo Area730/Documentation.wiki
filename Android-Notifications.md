@@ -183,7 +183,7 @@ AndroidNotifications.clearAll();
 To update one-time or repeating notification, schedule a notification with updated data and with ID of the notification you want to update.
 
 
-### Show android toast notification
+## Show android toast notification
 
 To show a toast notification use AndroidNotifications.showToast(string text).    
 
