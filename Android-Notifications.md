@@ -12,16 +12,15 @@ If you have activity that extends **UnityPlayerNativeActivity **- set its full n
 If you don't have any - add this activity to your manifest (between <application> tags):
 
 ```xml
-<activity android:name="com.unity3d.player.UnityPlayerNativeActivity"
-                  android:label="@string/app_name">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-            </intent-filter>
-            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
-            <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false" />
-        </activity>
+<activity android:name="com.unity3d.player.UnityPlayerNativeActivity" android:label="@string/app_name">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+        <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+    </intent-filter>
+    <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+    <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false" />
+</activity>
 ```
 
 ### Creating notifications
