@@ -22,7 +22,7 @@ If you don't have any - add this activity to your manifest:
     <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false" />
 </activity>
 ```
-### Schedule simple notification
+### Schedule notifications
 The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
 
 The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments - id of the notification, title and notification text.
@@ -53,9 +53,12 @@ builder.setDelay(delay);
 
 AndroidNotifications.scheduleNotification(builder.build());
 ```
+## Customization
+NotificationBuilder allows you to set different parameters of your notification such as color, small icon, large icon, auto cancel, alert once, ticker, notification number, sound, vibration pattern, group, sort key and if the notification repeats every interval of time.    
 
-NotificationBuilder allows you to set different parameters of your notification such as color, small icon, large icon, auto cancel, alert once, ticker, notification number, sound, vibration pattern, group, sort key and if the notification repeats every interval of time.
-**All methods with description you can find in NotificationBuilder.cs file.**
+**All methods with description you can find in NotificationBuilder.cs file.**    
+
+Next example shows scheduling of the notification with 
 
 ### Creating notifications
 
