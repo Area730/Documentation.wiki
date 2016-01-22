@@ -25,7 +25,7 @@ If you don't have any - add this activity to your manifest:
 ### Schedule simple notification
 The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
 
-How to schedule the simple notification from code:
+Next example example shows how to schedule the notification that will be shown immediately:
 ```c#
 int id          = 1;
 string title    = "Notification titile";
@@ -35,7 +35,8 @@ NotificationBuilder builder = new NotificationBuilder(id, title, body);
 AndroidNotifications.scheduleNotification(builder.build());
 ```
 
-This notification will be delivered immediately. If you want to set delay - call builder.setDelay(int miliseconds) or builder.setDelay(System.TimeSpan delayTime). The next example shows how to create a notification that will be shown in one hour:
+
+If you want to set delay - call builder.setDelay(int miliseconds) or builder.setDelay(System.TimeSpan delayTime). The next example shows how to create a notification that will be shown in one hour:
 
 ```c#
 int id          = 1;
