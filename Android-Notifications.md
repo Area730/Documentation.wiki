@@ -23,7 +23,7 @@ If you don't have any - add this activity to your manifest:
 </activity>
 ```
 ## Schedule simple notifications
-The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
+**The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.**
 
 The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments - id of the notification, title and notification text.
 
@@ -106,8 +106,10 @@ AndroidNotifications.scheduleNotification(builder.build());
 ## Settings icons
 You can set custom icons for your notification. There are 2 types of icon - small and large. Small icon should be mask. And large icon can be regular one. Both icons should be located in _Assets/Plugins/Android/Notfications/res/drawable_ folder or one of the drawable folders (e.g. drawable-mdpi etc.). 
 
-I suggest you use these icon generators for icons:
-1. [Small icon generator](http://romannurik.github.io/AndroidAssetStudio/icons-notification.html#source.space.trim=1&source.space.pad=0&name=ic_stat_example) - generate and download archive with your icons. Then just copy all drawable folders from the archive into _Assets/Plugins/Android/Notifications/res_ folder and set **the name of the icon without extension** as your small icon - **builder.setSmallIcon("myIcon")**  
+I suggest you use these icon generators for icons:    
+
+1. [Small icon generator](http://romannurik.github.io/AndroidAssetStudio/icons-notification.html#source.space.trim=1&source.space.pad=0&name=ic_stat_example) - generate and download archive with your icons. Then just copy all drawable folders from the archive into _Assets/Plugins/Android/Notifications/res_ folder and set **the name of the icon without extension** as your small icon - **builder.setSmallIcon("myIcon")**      
+
 2. [Large icon generator](http://romannurik.github.io/AndroidAssetStudio/icons-launcher.html#foreground.space.trim=1&foreground.space.pad=0&foreColor=607d8b%2C0&crop=0&backgroundShape=square&backColor=ffffff%2C100&effects=none) - generate and download archive with your icons. The archive will contain mipmap folders (mipmap-mdpi, mipmap-hdpi etc.). Copy the icons into corresponding **drawable **folders in _Assets/Plugins/Android/Notifications/res_ folder (icon from mipmap-hdpi into drawable-hdpi, mipmap-mdpi into drawable-mdpi etc.). Next, set **the name of the icon without extension** as your large icon - **builder.setLargeIcon("myLargeIcon")**  
 
 
