@@ -131,7 +131,7 @@ AndroidNotifications.scheduleNotification(builder.build());
 ``` 
 
 ## Settings custom sound
-You can set custom sound for your notification. The sound should be located in _Assets/Plugins/Android/Notifications/res/raw_ folder. To set custom sound use builder.setSound("mySound") method. **Name of the sound file should be without extension. **
+You can set custom sound for your notification. The sound should be located in _Assets/Plugins/Android/Notifications/res/raw_ folder. To set custom sound use builder.setSound("mySound") method. **Name of the sound file should be without extension.**
 
 ```c#
 int     id      = 1;
