@@ -5,7 +5,7 @@
 **If you don't** - add this manifest (https://yadi.sk/d/PIzCJa-jif8Zo) to _Assets/Plugins/Android_ folder.      
 **If you do** - check if it contains UnityPlayerNativeActivity or the one that extends it.       
 If you have UnityPlayerNativeActivity - you are good to go.      
-If you have activity that extends **UnityPlayerNativeActivity **- set its full name (e.g. com.unity3d.player.UnityPlayerNativeActivity) in _Window->Ultimate Local Notifications -> Settings_   
+If you have activity that extends **UnityPlayerNativeActivity**- set its full name (e.g. com.unity3d.player.UnityPlayerNativeActivity) in _Window->Ultimate Local Notifications -> Settings_   
  
 ![](https://s80f.storage.yandex.net/rdisk/2c21d73789390e984906ea618594ac78f7edb74210a100ca0e7c845a314f281d/inf/fM5fuwoWqaVBdsEGmw0XObS8y9udWravgAB4lGU8gE9j9GZCTOMfNT9cJZeTzn8Ti7LwA0HbfTnt6WA208BhNw%3D%3D?uid=0&filename=unityClassField.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-117956214439f66fdd4c42a18d18f85c-downloader10h&ts=529e4b75a67a5&s=fce78d907395223a9ca7a8cad11467d21751df584119ceb6107bda0aab7a0467&bp=/47/2/data-0.6:13365200476:10265)
 
