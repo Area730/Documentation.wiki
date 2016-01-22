@@ -1,6 +1,6 @@
 ### Install
 
-1. Import the plugin into your Unity project.
+1. Import [this plugin](https://www.assetstore.unity3d.com/#!/content/45507) into your Unity project.
 2. Check if you have **AndroidManifest.xml** in Assets/Plugins/Android folder.      
 **If you don't** - add this manifest (https://yadi.sk/d/PIzCJa-jif8Zo) to _Assets/Plugins/Android_ folder.      
 **If you do** - check if it contains UnityPlayerNativeActivity or the one that extends it.       
@@ -24,6 +24,8 @@ If you don't have any - add this activity to your manifest:
 ```
 ### Schedule simple notification
 The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder.
+
+The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments - id of the notification, title and notification text.
 
 Next example example shows how to schedule the notification that will be shown immediately:
 ```c#
@@ -52,21 +54,13 @@ builder.setDelay(delay);
 AndroidNotifications.scheduleNotification(builder.build());
 ```
 
+NotificationBuilder allows you to set different parameters of your notification such as color, small icon, large icon, auto cancel, alert once, ticker, notification number, sound, vibration pattern, group, sort key and if the notification repeats every interval of time.
+**All methods with description you can find in NotificationBuilder.cs file.**
+
 ### Creating notifications
-To use Android Local Notifications you have to import [plugin](https://www.assetstore.unity3d.com/#!/content/45507) to your project.
 
 
-The notifications are created using **NotificationBuilder** class. Its constructor takes 3 arguments (required notification fields) - id of the notification, title and notification text.
-
-```c#
-int id = 1;
-string title = "Notification titile";
-string body = "Notification body";
-
-NotificationBuilder builder = new NotificationBuilder(id, title, body);
-```
-
-Then you can add extra options or edit the values of the existing using NotificationBuilder interface. All methods with description you can find in **NotificationBuilder.cs** file. 
+Then you can add extra options or edit the values of the existing using NotificationBuilder interface. 
 
 e.g.
 ```c#
