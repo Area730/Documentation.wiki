@@ -22,7 +22,7 @@ IOSNotifications.scheduleNotification(builder.build());
 ```
 
 ###Schedule delayed notifications
-If you want to set delay - call builder.setDelay(int miliseconds) or builder.setDelay(System.TimeSpan delayTime). The next example shows how to create a notification that will be shown in one hour:
+If you want to set delay - call `builder.setDelay(int milliseconds)` or `builder.setDelay(System.TimeSpan delayTime)`. The next example shows how to create a notification that will be shown in one hour:
 
 ```c#
 int id          = 1;
@@ -42,6 +42,7 @@ IOSNotifications.scheduleNotification(builder.build());
 
 To set repeating notification you should set notification as repeating and set the time interval.
 According to [Apple documntaion](https://developer.apple.com/library/prerelease/watchos/documentation/iPhone/Reference/UILocalNotification_Class/index.html#//apple_ref/occ/instp/UILocalNotification/repeatInterval) it is allowed to repeat notification every:
+
 1. Minute
 2. Hour
 3. Day
