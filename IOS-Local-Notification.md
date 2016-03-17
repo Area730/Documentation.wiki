@@ -77,6 +77,17 @@ IOSNotifications.scheduleNotification(builder.build());
 ```
 
 ###Settings custom sound
+Now its supported only `wav` format sound notification.
+Next section show how to use custom sound for notification
+
+```c#
+  NotificationBuilder builder = new NotificationBuilder(id, title, body);
+            builder.setSound("notification_sound");//without wav extention
+                
+  IOSNotifications.scheduleNotification(builder.build());
+```
+**When you set up sound via script please add source file to the xCode project manually.**
+
 
 ###Cancel notification by id (both repeating and one-time)
 ```c#
