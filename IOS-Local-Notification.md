@@ -86,7 +86,8 @@ Next section show how to use custom sound for notification
                 
   IOSNotifications.scheduleNotification(builder.build());
 ```
-**When you set up sound via script please add source file to the xCode project manually.**
+**\*Important** *When you set up sound via script please add source file to the xCode project(main bundle) manually.*
+If you change audioclips via Editor please check *Assets/StreamingAssets* and *Assets/Plugins/IOS/Notifications* folders to delete old clips.
 
 
 ###Cancel notification by id (both repeating and one-time)
