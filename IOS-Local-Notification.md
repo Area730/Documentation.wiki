@@ -2,6 +2,9 @@
 
 Import [this plugin](http://u3d.as/pUc) to your Unity project
 
+Now you could build and run application to test it
+![Example Scene](https://www.dropbox.com/s/mm46ycmcjpv3wm6/Screen%20Shot%202016-03-17%20at%2011.43.25%20PM.png?raw=1)
+
 #Create Notification With Code
 
 ###Schedule simple notification
