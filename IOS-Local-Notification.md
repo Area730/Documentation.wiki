@@ -59,7 +59,7 @@ string body     = "Notification body";
 
 // Show notification in one hour
 NotificationBuilder builder = new NotificationBuilder(id, title, body);
-builder.setInterval(IntervalUnits.MINUTE);
+builder.setInterval(IntervalUnits.HOUR);
 
 IOSNotifications.scheduleNotification(builder.build());
 
@@ -89,7 +89,7 @@ Next section show how to use custom sound for notification
                 
   IOSNotifications.scheduleNotification(builder.build());
 ```
-**\*Important** *When you set up sound via script please add source file to the xCode project(main bundle) manually.*
+**\*Important** *When you set up sound via script please add source file to the xCode project into *Data/Raw* folder manually.*
 If you change audioclips via Editor please check *Assets/StreamingAssets* and *Assets/Plugins/IOS/Notifications* folders to delete old clips.
 
 
