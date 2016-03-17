@@ -4,7 +4,7 @@
 
 Import [this plugin](https://assetstore.com) to your Unity project
 
-##Code adjustment
+##Create Notification with code
 
 ### Schedule simple notification
 **The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Example_ to test notification.**
@@ -63,8 +63,7 @@ IOSNotifications.scheduleNotification(builder.build());
 
 ```
 ##Create Notification With Visual Tool
-
-
+![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?dl=0)
 
 
 
