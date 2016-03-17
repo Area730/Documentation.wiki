@@ -104,7 +104,7 @@ IOSNotifications.showToast("Download completed");
 ```
 
 #Create Notification With Visual Tool
-![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?raw=0)
+![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?raw=1)
 To open visual tool to create notification go to *Window->IOS Local Notification*
 
 Next example shows scheduling of the notification created in editor with name **notificationOne**
