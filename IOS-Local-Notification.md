@@ -70,7 +70,7 @@ IOSNotifications.scheduleNotification(builder.build());
 IOSNotifications.cancelNotification(7);
 ```
 
-###Cancel all notification by id
+###Cancel all notification
 ```c#
 //cancel all notification
 IOSNotifications.cancelAll();
