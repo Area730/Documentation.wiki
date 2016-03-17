@@ -1,3 +1,10 @@
+
+[](#)
+[](#)
+[](#)
+[](#)
+[](#)
+
 ##Installation
 
 Import [this plugin](https://assetstore.com) to your Unity project
@@ -5,7 +12,7 @@ Import [this plugin](https://assetstore.com) to your Unity project
 #Create Notification With Code
 
 ###Schedule simple notification
-**The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Example_ to test notification.**
+The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Example_ to test notification.
 
 The notifications are created using `NotificationBuilder` class. Its constructor takes 3 arguments - `id` of the notification, `title` and `notification text`.
 
@@ -117,6 +124,5 @@ All native source code is holder in *Assets/Plugins/IOS/Notifications*
 All classes are located in **Area730.Notifications.IOS** namespace
 
 Example scene with sample code is included in the package *(Assets/Area730/Notifications/Examples)*
-
 
 
