@@ -1,13 +1,3 @@
-
-[Installation](#)
-[Create Notification With Code](#)
-[Schedule simple notification](#)
-[Schedule delayed notifications](#)
-[Repeating notifications](#)
-[](#)
-[](#)
-[](#)
-
 ##Installation
 
 Import [this plugin](https://assetstore.com) to your Unity project
@@ -127,4 +117,3 @@ All native source code is holder in *Assets/Plugins/IOS/Notifications*
 All classes are located in **Area730.Notifications.IOS** namespace
 
 Example scene with sample code is included in the package *(Assets/Area730/Notifications/Examples)*
-
