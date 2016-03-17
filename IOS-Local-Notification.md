@@ -1,6 +1,6 @@
 ##Installation
 
-Import [this plugin](https://assetstore.com) to your Unity project
+Import [this plugin](http://u3d.as/pUc) to your Unity project
 
 #Create Notification With Code
 
