@@ -111,7 +111,7 @@ if (builder != null)
 ```
 
 ##Modifying plugin
-All native source code is holder in *Assets/Plugins/IOS/Notifications*
+All native source code is holding in *Assets/Plugins/IOS/Notifications*
 
 ##Other
 All classes are located in **Area730.Notifications.IOS** namespace
