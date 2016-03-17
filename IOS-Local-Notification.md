@@ -1,12 +1,10 @@
-
-
-###Installation
+##Installation
 
 Import [this plugin](https://assetstore.com) to your Unity project
 
-##Create Notification with code
+#Create Notification With Code
 
-### Schedule simple notification
+###Schedule simple notification
 **The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Example_ to test notification.**
 
 The notifications are created using `NotificationBuilder` class. Its constructor takes 3 arguments - `id` of the notification, `title` and `notification text`.
@@ -62,9 +60,63 @@ builder.setInterval(IntervalUnits.MINUTE);
 IOSNotifications.scheduleNotification(builder.build());
 
 ```
-##Create Notification With Visual Tool
-![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?dl=0)
 
+###Settings custom sound
+
+
+###Cancel notification by id (both repeating and one-time)
+```c#
+//cancel notification with id 7
+IOSNotifications.cancelNotification(7);
+```
+
+###Cancel all notification by id
+```c#
+//cancel all notification
+IOSNotifications.cancelAll();
+```
+
+###Clear shown notifications
+```c#
+IOSNotifications.clearAll();
+```
+
+###Updating notifications
+To update one-time or repeating notification, schedule a notification with updated data and with ID of the notification you want to update.
+
+###Show IOS toast notification
+```c#
+IOSNotifications.showToast("Download completed");
+```
+
+#Create Notification With Visual Tool
+![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?dl=0)
+To open visual tool to create notification go to *Window->IOS Local Notification*
+
+Next example shows scheduling of the notification created in editor with name **notificationOne**
+
+```c#
+
+string notificationName = "notificationOne";
+
+// Method returns builder so you can config your notification afterwards if you want
+NotificationBuilder builder = AndroidNotifications.GetNotificationBuilderByName(notificationName);
+
+// If notification with specified name doesn't exist builder will be null
+if (builder != null)
+{
+    Notification notif = builder.build();
+    AndroidNotifications.scheduleNotification(notif);
+}
+```
+
+##Modifying plugin
+All native source code is holder in *Assets/Plugins/IOS/Notifications*
+
+##Other
+All classes are located in **Area730.Notifications.IOS** namespace
+
+Example scene with sample code is included in the package *(Assets/Area730/Notifications/Examples)*
 
 
 
