@@ -62,8 +62,21 @@ IOSNotifications.scheduleNotification(builder.build());
 
 ```
 
-###Settings custom sound
+###Set Up Badge Number
+```c#
+int id          = 1;
+string title    = "Notification titile";
+string body     = "Notification body";
 
+// Show notification in one hour
+NotificationBuilder builder = new NotificationBuilder(id, title, body);
+builder.setNumber(3);
+
+IOSNotifications.scheduleNotification(builder.build());
+
+```
+
+###Settings custom sound
 
 ###Cancel notification by id (both repeating and one-time)
 ```c#
@@ -91,7 +104,7 @@ IOSNotifications.showToast("Download completed");
 ```
 
 #Create Notification With Visual Tool
-![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?dl=0)
+![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?raw=0)
 To open visual tool to create notification go to *Window->IOS Local Notification*
 
 Next example shows scheduling of the notification created in editor with name **notificationOne**
