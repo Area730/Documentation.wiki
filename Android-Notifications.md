@@ -208,7 +208,7 @@ For detailed information on notification options please refer to [official Andro
 
 ## Schedule notification created in editor
 You can get notification you created by its name you set in editor    
-![](https://s57f.storage.yandex.net/rdisk/00b6d3185eca968eff1b45fce1bbacd91da8b75a25d91dd13f5531d1980efd3e/inf/fM5fuwoWqaVBdsEGmw0XOTZlGVZmppncIk5FdFTEwoMylOx4r3C9IeuVJVLDx37b-1OyWYuT6OANs2Sejh5TSw%3D%3D?uid=0&filename=nameNotif.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-8b899b0bba229bae987c84ea2c61dd63-downloader1h&ts=529eee0d17588&s=1db94c263f10825345a2f838e24b0f6ffbf43e11341dabfe3fd3602f6e575b31&bp=/33/1/data-0.4:48644318967:3456)
+![](https://www.dropbox.com/s/h49gx2lixcgku8e/nameNotif.png?raw=1)
 
 Next example shows scheduling of the notification created in editor with name **notificationOne**
 
@@ -231,7 +231,7 @@ if (builder != null)
 ## Modifying a plugin
 
 Source code of the plugin is included in the package. You can easily extend it if you want. Java library is built with **AndroidStudio**. There are 2 tasks in _build.gradle_ file you should modify - **deleteOldJar** and **exportJar**.      
-![](https://s15h.storage.yandex.net/rdisk/cf19ad46ba288741f78d0c228dee44c6f918585f7d55bf00a87cbd1f2302f9fb/inf/fM5fuwoWqaVBdsEGmw0XOYxqK9JUuklfXp1lXAe3hqbZQv5Gm4aoZUGbasjkWr3aFxuKzzFoGg9YDndGVxStVw%3D%3D?uid=0&filename=gradleTasks.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-a1f4e5e8fecd64c98730405a11c6835e-downloader3d&ts=529ee9e3f4949&s=d85401ff137c883ce51545c78f99df4b8454c6126af6a95b01713c2be43cdf19&bp=/1/1/data-0.17:27141816163:27487)     
+![](https://www.dropbox.com/s/qbqzhfys4fwa0w4/gradleTasks.png?raw=1)     
 
 In **deleteOldJar** task set path to the jar file you will export so every time you run a new build the old version will be deleted. In **exportJar** set the path where you want to export your jar.     
 
