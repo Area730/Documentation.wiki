@@ -194,13 +194,13 @@ AndroidNotifications.showToast("Download completed");
 
 ## Notification editor
 Plugin comes with editor extension that allows you to create notifications without the line of code. To open the notification editor window go to _Window -> Android Local Notifications_ . 
-      
-![](https://s52h.storage.yandex.net/rdisk/e6599df8e90a17e8e16a24040e69b3425b7366e5b9ed4286543c920dbc6478e4/inf/fM5fuwoWqaVBdsEGmw0XOZXwnbHbaJsM_kmSSyTN652UYzNlO-K_LiidsXx89Psimj8wHoV6b034s5do2vwzRQ%3D%3D?uid=0&filename=window-general.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-694f0af1aea98e2552a2e6e95a7f4e58-downloader10h&ts=529eebc63c8c5&s=b82ea44978cd3b5727841d4e84e3e8f6abdfde4ae740827c4a82733666c7b9a5&bp=/59/1/data-0.8:2974676352:7495)
+
+![](https://www.dropbox.com/s/6eaaozky16zga9g/window-general.png?raw=1)
 
 In **Help** section you will find some useful links. In **Settings** section you can set custom Unity class if your activity extends _UnityPlayerNativeActivity_ . 
 In **Notification List** section you can add and modify notifications. 
        
-![](https://s60f.storage.yandex.net/rdisk/684b74aa72a19ae599654f3dbd672c78f708faaf2fa8cd160b9f02a0c0fec8f8/inf/fM5fuwoWqaVBdsEGmw0XOcUgsdq1XTcgcC2j_9ZzC4N_blgGXbzzi3xpBsZRlzYLLRN2dt2t9q8UBf6WOHTcag%3D%3D?uid=0&filename=notifEditor.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=08e1fe6a5f95643061fd349c4eb10243&force_default=no&ycrid=na-92617ca25e498f4f7efcc54630e42fb1-downloader11h&ts=529eecc08db93&s=6eab429453c5529da2945be4bddcb87f00f706013321162b8c32f8c4f2601a55&bp=/30/3/data-0.7:30491204717:32072)
+![](https://www.dropbox.com/s/oqemhfrotuqwsct/notifEditor.png?raw=1)
       
 When you set custom notification sound or icons in editor window - they will be automatically copied to Notifications/res/drawable and Notifications/res/raw folders. **Though you will still need to add resized versions to drawable-hdpi and other folders using icon generators mentioned above**. 
 
