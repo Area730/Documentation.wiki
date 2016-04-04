@@ -129,13 +129,13 @@ Next example shows scheduling of the notification created in editor with name **
 string notificationName = "notificationOne";
 
 // Method returns builder so you can config your notification afterwards if you want
-NotificationBuilder builder = AndroidNotifications.GetNotificationBuilderByName(notificationName);
+NotificationBuilder builder = IOSNotifications.GetNotificationBuilderByName(notificationName);
 
 // If notification with specified name doesn't exist builder will be null
 if (builder != null)
 {
     Notification notif = builder.build();
-    AndroidNotifications.scheduleNotification(notif);
+    IOSNotifications.scheduleNotification(notif);
 }
 ```
 
