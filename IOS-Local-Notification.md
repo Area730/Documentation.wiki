@@ -5,12 +5,12 @@ Import [this plugin](http://u3d.as/pUc) to your Unity project
 Now you could build and run application to test. But please read all documentation!
 ![Example Scene](https://www.dropbox.com/s/mm46ycmcjpv3wm6/Screen%20Shot%202016-03-17%20at%2011.43.25%20PM.png?raw=1)
 
-#Create Notification With Code
+#Create IOSNotification With Code
 
 ###Schedule simple notification
-The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Examples_ to test notification.
+The package contains code samples in Assets/Area730/Notifications/Examples/Scripts folder. Also you can build and run example scene _Assets/Area730/Notifications/IOS/Examples to test notification.
 
-The notifications are created using `NotificationBuilder` class. Its constructor takes 3 arguments - `id` of the notification, `title` and `notification text`.
+The notifications are created using `IOSNotificationBuilder` class. Its constructor takes 3 arguments - `id` of the notification, `title` and `notification text`.
 
 Next example example shows how to schedule the notification that will be shown immediately:
 
@@ -19,7 +19,7 @@ int id          = 1;
 string title    = "Notification titile";
 string body     = "Notification body";
 
-NotificationBuilder builder = new NotificationBuilder(id, title, body);
+IOSNotificationBuilder builder = new IOSNotificationBuilder (id, title, body);
 IOSNotifications.scheduleNotification(builder.build());
 
 ```
@@ -35,7 +35,7 @@ string body     = "Notification body";
 // Show notification in one hour
 TimeSpan delay  = new TimeSpan(1, 0, 0); 
 
-NotificationBuilder builder = new NotificationBuilder(id, title, body);
+IOSNotificationBuilder builder = new IOSNotificationBuilder (id, title, body);
 builder.setDelay(delay);
 
 IOSNotifications.scheduleNotification(builder.build());
@@ -58,7 +58,7 @@ string title    = "Notification titile";
 string body     = "Notification body";
 
 // Show notification in one hour
-NotificationBuilder builder = new NotificationBuilder(id, title, body);
+IOSNotificationBuilder builder = new IOSNotificationBuilder (id, title, body);
 builder.setInterval(IntervalUnits.HOUR);
 
 IOSNotifications.scheduleNotification(builder.build());
@@ -72,7 +72,7 @@ string title    = "Notification titile";
 string body     = "Notification body";
 
 // Show notification in one hour
-NotificationBuilder builder = new NotificationBuilder(id, title, body);
+IOSNotificationBuilder builder = new IOSNotificationBuilder (id, title, body);
 builder.setNumber(3);
 
 IOSNotifications.scheduleNotification(builder.build());
@@ -84,7 +84,7 @@ Now its supported only `wav` format sound notification.
 Next section show how to use custom sound for notification
 
 ```c#
-  NotificationBuilder builder = new NotificationBuilder(id, title, body);
+  IOSNotificationBuilder builder = new IOSNotificationBuilder (id, title, body);
             builder.setSound("notification_sound");//without wav extention
                 
   IOSNotifications.scheduleNotification(builder.build());
@@ -118,8 +118,9 @@ To update one-time or repeating notification, schedule a notification with updat
 IOSNotifications.showToast("Download completed");
 ```
 
-#Create Notification With Visual Tool
-![Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?raw=1)
+#Create IOSNotification With Visual Tool
+![IOS Notification Editor](https://www.dropbox.com/s/e6jgicfd9xlhazt/notification.png?raw=1)
+
 To open visual tool to create notification go to *Window->IOS Local Notification*
 
 Next example shows scheduling of the notification created in editor with name **notificationOne**
@@ -129,15 +130,18 @@ Next example shows scheduling of the notification created in editor with name **
 string notificationName = "notificationOne";
 
 // Method returns builder so you can config your notification afterwards if you want
-NotificationBuilder builder = IOSNotifications.GetNotificationBuilderByName(notificationName);
+IOSNotificationBuilder builder = IOSNotifications.GetNotificationBuilderByName(notificationName);
 
 // If notification with specified name doesn't exist builder will be null
 if (builder != null)
 {
-    Notification notif = builder.build();
+    IOSNotification notif = builder.build();
     IOSNotifications.scheduleNotification(notif);
 }
 ```
+#Push Notification with [OneSignal](https://onesignal.com/) integration
+Add `CrossPlatformPushNotificationController.cs` to some object in your scene
+and paste `id` from created application in onesignal. For more information go [here](https://documentation.onesignal.com/docs/generating-an-ios-push-certificate).  
 
 ##Modifying plugin
 All native source code is holding in *Assets/Plugins/IOS/Notifications*
