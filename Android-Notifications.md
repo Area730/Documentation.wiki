@@ -226,6 +226,20 @@ if (builder != null)
 }
 
 ```
+###Push Notification With [OneSignal](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk)
+To configure push notification for android platform follow next steps:
+
+1. Create [GMS](https://console.cloud.google.com/project) application by following [this](https://documentation.onesignal.com/docs/android-generating-a-gcm-push-notification-key) tutorial instruction.
+
+2. Do [step 3](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk) to config your `AndroidManifest.xml`
+
+3. Go to `Assets/Area730/Notifications/PushNotification` drag and drop `PushController.prefab` or just add `CrossPlatformPushNotificationController.cs` script to your gameobject.
+
+4. Fill the values in `CrossPlatformPushNotificationController.cs`.
+
+Now you are ready to send notifications.
+After these steps you will be able to send push notification using [OneSignal](https://onesignal.com/) service.
+
 
 
 ## Modifying a plugin
