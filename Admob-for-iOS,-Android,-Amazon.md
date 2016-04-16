@@ -1,5 +1,10 @@
 # Import
-To start using [this plugin](https://www.assetstore.unity3d.com/en/#!/content/57268) please watch [this](https://www.youtube.com/watch?v=S7F9enxcvTE) tutorial. Or follow these steps:
+To start using [this plugin](https://www.assetstore.unity3d.com/en/#!/content/57268) please watch 
+tutorial.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/S7F9enxcvTE/0.jpg)](https://www.youtube.com/watch?v=S7F9enxcvTE)
+
+ Or follow these steps:
 
 
 1 Drag Admob prefab from `Area730/Admob/Prefabs` into your scene. You need to add this prefab to your game only once as `AdmobManager` is a singleton. 
